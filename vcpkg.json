@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "awitchersadventure",
+  "version-semver": "1.3.1",
+  "description": "A Witcher's Adventure.",
+  "license": "MIT",
+  "supports": "windows & x64",
+  "dependencies": [
+    "commonlibsse-ng",
+    "minhook",
+    "directxtk",
+    "rapidcsv",
+    "spdlog"
+  ],
+  "builtin-baseline": "15e5f3820f0370f1ba7150853762cec0688cd396"
+}
